@@ -3,16 +3,16 @@
 Plan de trabajo. Cada turno de trabajo (cada ~20 min) toma la **primera tarea pendiente**,
 la implementa, la prueba (`npm run build` y `npm run lint`), la marca como hecha y hace commit + push.
 
-Stack: Next.js 15 (App Router) + TypeScript + Tailwind 4. Datos: Prisma + SQLite en desarrollo
-(fácil de pasar a Postgres/Supabase en producción). Pagos: proveedor simulado detrás de una interfaz
-(`PaymentProvider`), listo para conectar Stripe / Mercado Pago / Wompi cuando el dueño lo decida.
+Stack: Next.js 15 (App Router) + TypeScript + Tailwind 4. Datos: Drizzle ORM + libSQL/SQLite (archivo local en `data/`, Turso o Postgres en producción).
+
+Pagos: proveedor simulado detrás de una interfaz (`PaymentProvider`), listo para conectar Stripe / Mercado Pago / Wompi cuando el dueño lo decida.
 
 ## Fase 1 — Landing
 - [x] Landing: hero, app, clases, planes, FAQ, CTA (`/`)
 - [x] Revisión visual en móvil y escritorio (capturas) y ajustes
 
 ## Fase 2 — Base de la app
-- [ ] Prisma + SQLite: modelos User, Plan, Membership, Payment, Checkin, GymClass, ClassSession, Booking, Exercise, Routine, RoutineExercise, WorkoutLog
+- [x] Drizzle + SQLite: modelos User, Plan, Membership, Payment, Checkin, GymClass, ClassSession, Booking, Exercise, Routine, RoutineExercise, WorkoutLog
 - [ ] Seed con planes, clases, ejercicios y usuarios demo (socio y admin)
 - [ ] Autenticación (email + contraseña, sesión con cookie firmada, roles socio/admin/recepción)
 - [ ] Registro `/registro?plan=` y login `/login`
