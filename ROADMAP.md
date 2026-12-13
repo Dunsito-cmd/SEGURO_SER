@@ -9,7 +9,7 @@ Stack: Next.js 15 (App Router) + TypeScript + Tailwind 4. Datos: Prisma + SQLite
 
 ## Fase 1 — Landing
 - [x] Landing: hero, app, clases, planes, FAQ, CTA (`/`)
-- [ ] Revisión visual en móvil y escritorio (capturas) y ajustes
+- [x] Revisión visual en móvil y escritorio (capturas) y ajustes
 
 ## Fase 2 — Base de la app
 - [ ] Prisma + SQLite: modelos User, Plan, Membership, Payment, Checkin, GymClass, ClassSession, Booking, Exercise, Routine, RoutineExercise, WorkoutLog
